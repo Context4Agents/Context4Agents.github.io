@@ -61,3 +61,43 @@ section[id],.subsection[id]{scroll-margin-top:100px}
 #home .hero-lede{margin-inline:auto}
 #home .meta,#home .actions{justify-content:center}
 @media(max-width:760px){#home .hero-inner{padding:58px 0 64px}}
+
+/* Workshop program and post-review directories */
+html{scroll-padding-top:78px}
+section[id],.subsection[id]{scroll-margin-top:0}
+.nav-links{gap:2px}
+.nav-links a{padding:8px;font-size:.88rem}
+.footer-links{max-width:520px;gap:8px 18px}
+#dates{margin:0;padding:56px 0;border:0}
+.milestones{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.milestones>div{display:flex;flex-direction:column;background:white;padding:16px;border-top:3px solid var(--teal);border-radius:0 0 10px 10px}
+.milestones>div:nth-child(-n+3){border-color:#a6bcbe}
+.milestones>div:nth-child(4){border-color:var(--gold)}
+.milestones span,.milestones small{font-size:.89rem;color:var(--muted)}
+.milestones strong{margin-top:auto;padding-top:12px;font-size:1.1rem}
+.milestones>div:nth-child(n+4) small{font-weight:650;color:#006f75}
+#dates .fine{margin:16px 0 0;max-width:none}
+.timetable,.paper-list,.pc-list{list-style:none;padding:0;margin:28px 0 0}
+.timetable li,.paper-list li,.pc-list li{border-top:1px solid var(--line);padding:18px 0}
+.timetable li{display:grid;grid-template-columns:180px 1fr;padding:16px;gap:8px}
+.timetable span{font-variant-numeric:tabular-nums;color:#006f75;font-weight:650}
+.timetable li:nth-child(4){background:#eff7f6}
+.paper-list h3{font-size:1.1rem;line-height:1.45;margin-bottom:5px;overflow-wrap:anywhere}
+.paper-list p,.pc-list span{max-width:none;color:var(--muted);margin:0;font-size:.96rem}
+.pc-list{display:grid;grid-template-columns:1fr 1fr;column-gap:6%}
+.pc-list li{padding:12px 0}
+.pc-list span{display:block}
+@media(max-width:1080px){
+.site-header{position:static}
+html{scroll-padding-top:0}
+.nav{flex-direction:column;align-items:flex-start;gap:8px;padding:16px 0}
+.nav-links a{padding:4px 10px 4px 0}
+.milestones{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:700px){
+.milestones{grid-template-columns:1fr 1fr}
+.milestones>div:last-child{grid-column:1/-1}
+.pc-list{grid-template-columns:1fr}
+.timetable li{grid-template-columns:115px 1fr;padding:14px 4px;font-size:.94rem}
+}
+@media(max-width:390px){.milestones{grid-template-columns:1fr}.timetable li{grid-template-columns:1fr;gap:2px}}
